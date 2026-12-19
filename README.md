@@ -5,6 +5,7 @@ so this is a project is to display css and html no js, in this project i made a 
 
 ![imagealt](https://github.com/AlteranteTony/desk-of-memories/blob/e97048042f88721d6e6d568885fe5d45a5954b1a/SS/Screenshot%201.png)
 ![imagealt](https://github.com/AlteranteTony/desk-of-memories/blob/0d48c2c9485cb4069d611910c7bc6a039e1683d7/SS/Screenshot%20.png)
+![imagealt](https://github.com/AlteranteTony/desk-of-memories/blob/90844198827d358f9e1d428eac9d9ff7e18f4c92/SS/PICTURE.png)
 # Tech stack
 - html
 - css
