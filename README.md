@@ -1,12 +1,19 @@
 # desk of memories
-so this is a project is to display css and html no js, in this project i made a desk that has drawers which on hovering shows your fond memories.
+so this is a project is to display css and html no js, in this project i made  desks(yes there are 2) that has drawers which on hovering shows your fond memories.
 Now live at:https://desk-of-memories.vercel.app/
+
+## steps to use the website
+- click the link to visit the website.
+- on the left there are 2 desks. you are on 1s't when u open it for the first time and click on " desk 2" to view second desk. click on "desk 1" to go on it again
+- hover on desk to view what's inside
+- the little rectangle that you can see coming out of the desk are the drawers
 
 # images
 
 ![imagealt](https://github.com/AlteranteTony/desk-of-memories/blob/e97048042f88721d6e6d568885fe5d45a5954b1a/SS/Screenshot%201.png)
 ![imagealt](https://github.com/AlteranteTony/desk-of-memories/blob/0d48c2c9485cb4069d611910c7bc6a039e1683d7/SS/Screenshot%20.png)
 ![imagealt](https://github.com/AlteranteTony/desk-of-memories/blob/90844198827d358f9e1d428eac9d9ff7e18f4c92/SS/PICTURE.png)
+
 # Tech stack
 - html
 - css
