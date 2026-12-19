@@ -15,9 +15,7 @@ footer p {
     margin: 4px 0;
 }
 
-.drawer{
-    display: none;
-}
+
 
 aside{
     position: fixed;
@@ -38,4 +36,133 @@ aside a{
     color: rgb(255, 32, 32);
     text-decoration: none;
     font-weight:'Komika Axis', sans-serif ;
+    
+}
+
+aside a:hover{
+    color: yellow;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 25px 5px 190px;
+    justify-content: space-between;
+    min-height: 100vh;
+    text-align: center;
+}
+
+main{
+    position: relative;
+    width: 450px;
+    height: 250px;
+    margin: 160px auto;
+}
+
+section{
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    padding-top: 25px;
+    border: 8px solid #412a08;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    background-image: url(table.png);
+}
+
+.notebook{
+    transform: rotate(-6.7deg);
+    height: 200px;
+    width: 165px;
+    margin: 0 auto;
+    background-color: #fff0c2;
+    border-left: 4px solid #3a3a3a;
+    padding: 30px 15px 20px 20px;
+    box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
+
+}
+
+article,
+figure{
+    margin: 0;
+    padding: 8px;
+    background: #fffdf8;
+    font-size: 15px;
+}
+
+article h2,
+article p{
+    margin: 0 0 6px;
+}
+
+article h2 {
+    font-size: 1.1rem;
+}
+
+ul{
+    margin:0;
+    padding-left: 20px;
+    text-align: left;
+    
+}
+
+figure img{
+    height: 100%;
+    width:100%;
+    object-fit: cover;
+    display: block;
+}
+
+figcaption{
+    font-size: 0.8rem;
+    margin-top: 4px;
+}
+
+.song{
+    margin: 8px 0 0;
+}
+
+.song a {
+    display: inline-block;
+    padding: 4px 6px;
+    background: #fffdf8;
+    color: #362307;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+.drawer{
+    padding:7px;
+    background-color: rgb(85, 46, 46);
+    z-index: 1;
+    position: absolute;
+    border: 4px solid #4d3107
+    
+}
+
+#top-drawer{
+    padding-top: 30px;
+    top: -24px;
+    width: 300px;
+    height:230px;
+}
+
+#top-drawer:hover{
+    transform: translateY(-250px)
+}
+#top-drawer:hover{
+    transition:linear;
+}
+
+#left-drawer{
+    padding: 30px;
+    height: 200px;
+    width: 200px;
+    left: -24px;
+    top: 25px;
+}
+#left-drawer:hover{
+    transform: translateX(-245px);
 }
