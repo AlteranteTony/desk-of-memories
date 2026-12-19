@@ -1,0 +1,41 @@
+@import url('https://fonts.cdnfonts.com/css/komika-axis');
+
+
+body{
+    background-color: rgb(255, 82, 82);
+    text-align: center;
+    align-items: center;
+    font-family:'Komika Axis', sans-serif;
+     
+}
+
+header h1,
+header p,
+footer p {
+    margin: 4px 0;
+}
+
+.drawer{
+    display: none;
+}
+
+aside{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 167px;
+    height: 100vh;
+    background: rgb(69, 255, 69);
+    border-right: 5px solid rgb(255, 241, 43) ;
+    text-align: left;
+    padding: 24px 15px;
+}
+
+aside a{
+    display:block;
+    margin-top: 7px;
+    padding: 6px 8px;
+    color: rgb(255, 32, 32);
+    text-decoration: none;
+    font-weight:'Komika Axis', sans-serif ;
+}
