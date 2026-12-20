@@ -166,3 +166,69 @@ figcaption{
 #left-drawer:hover{
     transform: translateX(-245px);
 }
+
+.countdown{
+    text-align: center;
+    font-family: monospace;
+    padding: 25px;
+}
+
+#timer{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    background-color: aquamarine;
+    border: 4px bold black;
+    box-shadow:  10px 10px  rgba(0, 0, 0, 0.4)
+    
+
+}
+
+.album-box{
+
+    gap: 30px;
+}
+.album-box{
+    display: grid;
+    grid-template-columns: repeat(2,1fr)
+    
+
+}
+
+.albums img{
+    display: block;
+    object-fit: cover;
+    width: 120px;
+    height: 120px;
+    aspect-ratio: 1/1;
+   
+
+}
+
+.albums{
+    display: flex;
+    background-color:rgb(96, 255, 56);
+    border-color: black;
+    border-radius: 3px;
+    padding:20px;
+     
+}
+.albums h2{
+    font-size: 20px;
+    margin: 2px;
+    
+
+}
+
+.albums{
+    box-shadow: 10px 10px rgba(0, 0, 0, 0.5)
+}
+
+.albums p{
+    text-align: justify;
+}
+
+.albums:hover{
+    transform: translateY(-5px) scale(1.1);
+}
