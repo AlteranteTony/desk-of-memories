@@ -1,5 +1,5 @@
 # desk of memories
-so this is a project is to display css and html no js, in this project i made  desks(yes there are 2) that has drawers which on hovering shows your fond memories.
+so this is a project is to display css and html no js, in this project i made  desks(yes there are 2) that has drawers which on hovering shows your fond memories.(NEW) and your birth day countdown and you favourite albums)
 Now live at:https://desk-of-memories.vercel.app/
 
 ## steps to use the website
@@ -7,6 +7,8 @@ Now live at:https://desk-of-memories.vercel.app/
 - on the left there are 2 desks. you are on 1s't when u open it for the first time and click on " desk 2" to view second desk. click on "desk 1" to go on it again
 - hover on desk to view what's inside
 - the little rectangle that you can see coming out of the desk are the drawers
+- scroll to see you birthday countdown
+- scroll to see you fav albums
 
 # images
 
